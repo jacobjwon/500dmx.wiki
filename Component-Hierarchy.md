@@ -10,11 +10,6 @@
 * SessionFormContainer
   * SessionForm
 
-## Login Form
-
-* LoginFormContainer
-  * LoginForm
-
 ## Profile
 
 * UserProfileContainer
