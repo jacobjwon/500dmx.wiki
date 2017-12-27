@@ -5,25 +5,38 @@
   * MainPage
   * Footer
 
-## Session Form
+## NavBar
 
-* SessionFormContainer
-  * SessionForm
+* NavBar
+  * SessionButtonContainer + SessionButtons
+    * State: session
 
-## Profile
+## Users
 
-* UserProfileContainer
-  * UserProfileBox
-* PicIndexContainer
-  * PicIndex
-    * PicIndexItem
+* Home
+  * Components
+    * Masthead
+    * PhotoScrollContainer + PhotoScroll
+* UserProfileContainer + UserProfile
+  * Components
+    * UserProfile
+    * Masthead
+    * PhotoScrollContainer + PhotoScroll
 
-## Show Pic
+## Masthead
 
-* PicShowContainer
-  * PicIndexItem
+* Masthead
+  * State: session
 
-## Upload Pic
+## Photos
 
-* PicUploadContainer
-  * PicUploadBox
+* PhotoScrollContainer + PhotoScroll
+  * State: photos
+* PhotoItemContainer + PhotoItem
+  * State: photos
+
+## Session
+
+* SessionFormContainer + Session Form
+  * Route: /#/login and /#/signup
+  * State: errors.login
