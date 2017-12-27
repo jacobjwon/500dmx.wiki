@@ -1,0 +1,31 @@
+*** Users
+|col name|data type|details|
+|---+---+-----|
+|id|integer|not null, primary key|
+|username|string|not null, indexed, unique|
+|email|string|not null, indexed, unique|
+|password_digest|string|not null|
+|session_token|string|not null, indexed, unique|
+|bio|text||
+|profile_img_url|string||
+|created_at|datetime|not null|
+|updated_at|datetime|not null|
+
+*** Photos
+|col name|data type|details|
+|---+---+-----|
+|id|integer|not null, primary key|
+|title|string|not null|
+|description|text||
+|author_id|integer|not null, indexed, foreign key|
+|created_at|datetime|not null|
+|updated_at|datetime|not null|
+
+*** Follows
+|col name|data type|details|
+|---+---+-----|
+|id|integer|not null, primary key|
+|follower_id|integer|not null, indexed, unique|
+|followee_id|integer|not null, indexed, unique|
+|created_at|datetime|not null|
+|updated_at|datetime|not null|
