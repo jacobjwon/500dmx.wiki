@@ -4,7 +4,7 @@
 * /login
 * /signup
 * /feed
-* /:username
+* /users/:userId
 * /photos/new
 * /photos/photoId
 * /photos/:photoId/edit
