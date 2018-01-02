@@ -8,6 +8,7 @@
 |session_token|string|not null, indexed, unique|
 |bio|text||
 |profile_img_url|string||
+|cover_img_url|string||
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
